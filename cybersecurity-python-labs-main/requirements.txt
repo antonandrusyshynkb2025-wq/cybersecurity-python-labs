@@ -2,3 +2,6 @@
 uvicorn
 pydantic
 ruff
+requests==2.34.2
+pytest==9.2.0
+ruff==0.16.7
